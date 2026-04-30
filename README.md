@@ -111,7 +111,7 @@ We are a collective of:
 
 ## 📬 Contact
 
-- 📧 Email: your-email@example.com  
+- 📧 Email: debate@niit.edu.com  
 - 📱 Instagram: @yourpage  
 - 💼 LinkedIn: your-link  
 
